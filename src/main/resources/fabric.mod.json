@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ahprice",
+  "version": "${version}",
+  "name": "AH Price Highlight",
+  "description": "Podswietla na zielono przedmioty na rynku (/ah), ktore sa w cenie rownej lub nizszej niz ustawiona przez Ciebie.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.ahprice.AhPriceMod"] },
+  "mixins": ["ahprice.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
